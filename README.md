@@ -8,7 +8,7 @@ A Chrome extension that checks **"Also send to channel"** for you when you reply
 
 ## Install
 
-- Chrome Web Store: 【coming soon】
+- Chrome Web Store: [Thread Broadcast for Slack](https://chromewebstore.google.com/detail/cmmmhkfpidnmfpjfphfbekaijhpghopc)
 - From source: open `chrome://extensions`, turn on Developer mode, click **Load unpacked** and pick this folder.
 
 ## Development
@@ -34,6 +34,6 @@ Chrome 擴充功能：在 Slack 討論串回覆時，自動幫你勾好「同時
 - 某則回覆只想留在討論串，取消勾選就好，之後這個勾選框不會再被自動勾上。
 - 不用設定、不用登入、不收集資料，見 [PRIVACY.md](PRIVACY.md)。
 
-安裝：Chrome 商店【上架後補】；或 `chrome://extensions` 開啟開發人員模式 →「載入未封裝項目」選這個資料夾。
+安裝：[Chrome 商店](https://chromewebstore.google.com/detail/cmmmhkfpidnmfpjfphfbekaijhpghopc)；或 `chrome://extensions` 開啟開發人員模式 →「載入未封裝項目」選這個資料夾。
 
 改寫自 Adam Pritchard 的 [slack-thread-to-channel-checker](https://github.com/adam-p/slack-thread-to-channel-checker)（BSD 3-Clause，見 [LICENSE](LICENSE)）。與 Slack Technologies 無關，也未獲其認可。
